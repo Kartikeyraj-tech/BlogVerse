@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Base background aur text (dark mode) */
+html.dark body,
+html.dark #root {
+  background-color: #030712 !important;
+  color: #e5e7eb;
+}
+
+/* Backgrounds */
+.dark .bg-white { background-color: #1f2937 !important; }
+.dark .bg-gray-50 { background-color: #1f2937 !important; }
+.dark .bg-gray-100 { background-color: #111827 !important; }
+.dark .bg-gray-400 { background-color: #111827 !important; }
+.dark .bg-gradient-to-br {
+  background-image: linear-gradient(to bottom right, #0f172a, #1e1b4b, #0f172a) !important;
+}
+
+/* Text */
+.dark .text-gray-800,
+.dark .text-gray-700 { color: #f3f4f6 !important; }
+.dark .text-gray-600,
+.dark .text-gray-500 { color: #9ca3af !important; }
+.dark .text-gray-900 { color: #f9fafb !important; }
+
+/* Borders */
+.dark .border-gray-200 { border-color: #374151 !important; }
+
+/* Inputs, textarea, select */
+.dark input:not([type="file"]),
+.dark textarea,
+.dark select {
+  background-color: #1f2937 !important;
+  color: #f3f4f6 !important;
+  border-color: #374151 !important;
+}
